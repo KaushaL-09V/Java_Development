@@ -1,0 +1,47 @@
+# Java build files
+target/
+out/
+
+# Gradle
+.gradle/
+build/
+
+# Maven
+.mvn/
+!/.mvn/wrapper/maven-wrapper.jar
+**/mvnw
+**/mvnw.cmd
+
+# IDE files
+*.iml
+.idea/
+*.ipr
+*.iws
+*.classpath
+*.project
+.settings/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+
+# Spring Boot specific
+application-*.yml
+application-*.properties
+
+# JAR/WAR files
+*.jar
+*.war
+*.ear
+
+# Test reports
+test-output/
+surefire-reports/

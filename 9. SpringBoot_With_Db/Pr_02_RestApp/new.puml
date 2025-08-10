@@ -1,0 +1,54 @@
+@startuml
+class com.Kaushal.Pr_02_RestApp.Pr02RestAppApplication {
++ {static} void main(String[])
+}
+
+class com.Kaushal.Pr_02_RestApp.dto.Person {
+- String name
+- String city
+- String gender
+- int age
+- String education
++ String getName()
++ void setName(String)
++ String getCity()
++ void setCity(String)
++ String getGender()
++ void setGender(String)
++ int getAge()
++ void setAge(int)
++ String getEducation()
++ void setEducation(String)
++ String toString()
+}
+
+
+interface com.Kaushal.Pr_02_RestApp.service.PersonService {
+~ List<Person> getAllPersonData()
+~ List<Person> filterDataBasedOnGender(List<Person>)
+}
+
+class com.Kaushal.Pr_02_RestApp.controller.TinderController {
+~ PersonService personService
++ List<Person> getAllPerson()
++ Person createUser(Person)
+}
+
+
+class com.Kaushal.Pr_02_RestApp.service.impl.PersonServiceimple {
+~ Person amit
+~ Person sumit
+~ Person neha
+~ Person ayushi
+~ Person angle_priya
+~ List<Person> personList
+~ String userGender
++ List<Person> getAllPersonData()
++ List<Person> filterDataBasedOnGender(List<Person>)
+}
+
+
+
+
+com.Kaushal.Pr_02_RestApp.service.PersonService <|.. com.Kaushal.Pr_02_RestApp.service.impl.PersonServiceimple
+@enduml

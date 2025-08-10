@@ -1,0 +1,76 @@
+@startuml
+class TrainSystem {
+- Map<String,Station> stations
+- Map<String,Train> trains
+- List<Scheduler> schdeules
++ void addStations(Station)
++ void addTrain(Train)
++ void addSchedule(Scheduler)
++ List<Scheduler> findMyTrain(String,String)
+}
+
+
+class Station {
+- String stationId
+- String stationName
+- List<Platform> platformList
++ String getStationId()
++ void setStationId(String)
++ String getStationName()
++ void setStationName(String)
++ List<Platform> getPlatformList()
++ void setPlatformList(List<Platform>)
++ String toString()
+}
+
+
+class Train {
+- String trainID
+- String trainName
+- String type
++ String getTrainID()
++ void setTrainID(String)
++ String getTrainName()
++ void setTrainName(String)
++ String getType()
++ void setType(String)
++ String toString()
+}
+
+
+class FindMyTrainApp {
++ {static} void main(String[])
+}
+
+class Platform {
+- int platformNumber
+- Train train
++ int getPlatformNumber()
++ void setPlatformNumber(int)
++ Train getTrain()
++ void setTrain(Train)
++ String toString()
+}
+
+
+class Scheduler {
+- Train train
+- Station station
+- String arrivalTime
+- String departureTime
+- Platform platform
++ Train getTrain()
++ void setTrain(Train)
++ Station getStation()
++ void setStation(Station)
++ String getArrivalTime()
++ void setArrivalTime(String)
++ String getDepartureTime()
++ void setDepartureTime(String)
++ Platform getPlatform()
++ void setPlatform(Platform)
++ String toString()
+}
+
+
+@enduml
